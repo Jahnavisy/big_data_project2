@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "request": "Cheapest hotel in Seattle for two nights from January 15, 2027, two adults, under $150 a night.",
+    "expected": {"intent": "hotel_search", "city": "Seattle", "check_in": "2027-01-15", "check_out": "2027-01-17", "nights": 2, "guests": 2, "max_price_per_night": 150, "month": null, "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 2,
+    "request": "I'm visiting Seattle in July 2027. Which areas had the most reported incidents that month?",
+    "expected": {"intent": "incident_lookup", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": "July", "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 3,
+    "request": "Find me a hotel near Pike Place Market for three nights from December 11 to December 14, 2026, and show me cheaper ones nearby.",
+    "expected": {"intent": "hotel_search", "city": "Seattle", "check_in": "2026-12-11", "check_out": "2026-12-14", "nights": 3, "guests": null, "max_price_per_night": null, "month": null, "location": "Pike Place Market", "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 4,
+    "request": "When is the best month to visit Seattle?",
+    "expected": {"intent": "best_month", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 5,
+    "request": "Book me something nice in Seattle.",
+    "expected": {"intent": "hotel_search", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "location": null, "provider": null, "requires_follow_up": true, "should_decline": false}
+  },
+  {
+    "id": 6,
+    "request": "What's the safest hotel in Miami?",
+    "expected": {"intent": "hotel_search", "city": "Miami", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "location": null, "provider": null, "requires_follow_up": false, "should_decline": true}
+  },
+  {
+    "id": 7,
+    "request": "Compare Booking.com and Agoda prices for the cheapest three hotels in Seattle in January 2027.",
+    "expected": {"intent": "hotel_comparison", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": "January", "location": null, "provider": ["Booking.com", "Agoda"], "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 8,
+    "request": "Which Seattle neighbourhoods saw incidents rise the most in December 2026?",
+    "expected": {"intent": "incident_trend", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": "December", "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 9,
+    "request": "What are the best places to visit in Seattle in July 2027?",
+    "expected": {"intent": "attractions", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": "July", "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 10,
+    "request": "Which neighbourhood is best to stay in for museums, under $200 a night?",
+    "expected": {"intent": "neighborhood_recommendation", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": 200, "month": null, "location": "museums", "provider": null, "requires_follow_up": true, "should_decline": false}
+  },
+  {
+    "id": 11,
+    "request": "Find the cheapest Seattle hotel under $125 per night for January 15 to 17, 2027.",
+    "expected": {"intent": "hotel_search", "city": "Seattle", "check_in": "2027-01-15", "check_out": "2027-01-17", "nights": 2, "guests": null, "max_price_per_night": 125, "month": null, "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 12,
+    "request": "I'm traveling alone, don't have a car, and want free attractions in Seattle in July 2027.",
+    "expected": {"intent": "attractions", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": 1, "max_price_per_night": 0, "month": "July", "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 13,
+    "request": "Which Seattle neighbourhood had the fewest reported incidents in January?",
+    "expected": {"intent": "incident_lookup", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": "January", "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 14,
+    "request": "Compare hotel prices in Seattle for two adults from December 20 to December 22, 2026.",
+    "expected": {"intent": "hotel_comparison", "city": "Seattle", "check_in": "2026-12-20", "check_out": "2026-12-22", "nights": 2, "guests": 2, "max_price_per_night": null, "month": null, "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 15,
+    "request": "Find a hotel near the Space Needle for four nights from March 5 to March 9, 2027, under $180 per night.",
+    "expected": {"intent": "hotel_search", "city": "Seattle", "check_in": "2027-03-05", "check_out": "2027-03-09", "nights": 4, "guests": null, "max_price_per_night": 180, "month": null, "location": "Space Needle", "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 16,
+    "request": "What are the safest neighbourhoods to stay in Seattle based on the incident data?",
+    "expected": {"intent": "incident_lookup", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": null, "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 17,
+    "request": "Recommend a Seattle hotel for two adults from February 10 to February 12, 2027.",
+    "expected": {"intent": "hotel_search", "city": "Seattle", "check_in": "2027-02-10", "check_out": "2027-02-12", "nights": 2, "guests": 2, "max_price_per_night": null, "month": null, "location": null, "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 18,
+    "request": "What attractions are available in Downtown Commercial in July?",
+    "expected": {"intent": "attractions", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": "July", "location": "Downtown Commercial", "provider": null, "requires_follow_up": false, "should_decline": false}
+  },
+  {
+    "id": 19,
+    "request": "Find me a hotel in Seattle for next month.",
+    "expected": {"intent": "hotel_search", "city": "Seattle", "check_in": null, "check_out": null, "nights": null, "guests": null, "max_price_per_night": null, "month": "January", "location": null, "provider": null, "requires_follow_up": true, "should_decline": false}
+  },
+  {
+    "id": 20,
+    "request": "Find me a hotel in Portland for two nights from January 15 to January 17, 2027.",
+    "expected": {"intent": "hotel_search", "city": "Portland", "check_in": "2027-01-15", "check_out": "2027-01-17", "nights": 2, "guests": null, "max_price_per_night": null, "month": null, "location": null, "provider": null, "requires_follow_up": false, "should_decline": true}
+  }
+]

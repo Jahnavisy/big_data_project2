@@ -1,0 +1,55 @@
+SAFE STAY - TASK 3 LLM COMPARISON
+Actual averages calculated across 2022-2024.
+Actual top 5: CAPITOL HILL, DOWNTOWN COMMERCIAL, QUEEN ANNE, NORTHGATE, SLU/CASCADE
+
+============================================================
+Experiment: Groq_without_data
+Model: Groq
+Condition: without_data
+Spearman correlation: 0.2945003710363823
+Top-5 overlap: 2/5
+Model top 5: ['DOWNTOWN COMMERCIAL', 'SODO', 'UNIVERSITY', 'CAPITOL HILL', 'CHINATOWN/INTERNATIONAL DISTRICT']
+Median percentage error: 72.00622083981337
+Matched neighbourhoods: 59
+Skipped neighbourhoods: []
+Invented neighbourhoods: []
+Validation issues: []
+
+============================================================
+Experiment: Ollama_without_data
+Model: Ollama
+Condition: without_data
+Spearman correlation: 0.46194434011193136
+Top-5 overlap: 1/5
+Model top 5: ['CHINATOWN/INTERNATIONAL DISTRICT', 'SODO', 'CENTRAL AREA/SQUIRE PARK', 'PIONEER SQUARE', 'DOWNTOWN COMMERCIAL']
+Median percentage error: 133.2814930015552
+Matched neighbourhoods: 59
+Skipped neighbourhoods: []
+Invented neighbourhoods: []
+Validation issues: []
+
+============================================================
+Experiment: Ollama_with_data
+Model: Ollama
+Condition: with_data
+Spearman correlation: 0.8807855132865517
+Top-5 overlap: 4/5
+Model top 5: ['CAPITOL HILL', 'DOWNTOWN COMMERCIAL', 'NORTHGATE', 'QUEEN ANNE', 'ROOSEVELT/RAVENNA']
+Median percentage error: 195.56650246305415
+Matched neighbourhoods: 59
+Skipped neighbourhoods: []
+Invented neighbourhoods: []
+Validation issues: []
+
+============================================================
+Experiment: Groq_with_data
+Model: Groq
+Condition: with_data
+Spearman correlation: 0.9167618147669293
+Top-5 overlap: 5/5
+Model top 5: ['CAPITOL HILL', 'DOWNTOWN COMMERCIAL', 'QUEEN ANNE', 'NORTHGATE', 'SLU/CASCADE']
+Median percentage error: 5.3191489357798674e-05
+Matched neighbourhoods: 59
+Skipped neighbourhoods: []
+Invented neighbourhoods: []
+Validation issues: []

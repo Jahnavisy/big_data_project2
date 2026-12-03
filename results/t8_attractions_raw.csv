@@ -1,0 +1,687 @@
+osm_id,name,category,latitude,longitude,wikipedia,wikidata,has_wikipedia_or_wikidata
+way_1036639868,12th Ave Square Park,park,47.607275,-122.3164525,,,False
+way_67116771,12th Avenue South Viewpoint,park,47.5779003,-122.3175051,,,False
+way_338550574,12th West and West Howe Park,park,47.6364796,-122.3733176,,,False
+way_858773084,1st Avenue South Street End,park,47.5430044,-122.3339769,,,False
+way_344614207,28th Avenue Northwest Street End,park,47.6674466,-122.392851,,,False
+node_2922455632,28th Avenue West Viewpoint,viewpoint,47.6317641,-122.3930556,,,False
+way_295020955,3001 E Madison Park,park,47.6251223,-122.2930134,,,False
+way_293091048,36th Avenue Northwest Street End,park,47.6685463,-122.4034799,,,False
+way_861130584,48th and Charlestown Landbanked Site,park,47.5700319,-122.3938133,,,False
+way_337082891,51st Avenue Northeast Street End,park,47.6558367,-122.2720152,,,False
+way_826002198,520 Bridge View Park,park,47.6371714,-122.2388825,,,False
+way_53788270,59th Street Park,park,47.6711001,-122.3534954,,,False
+way_50275555,6th Avenue Northwest Pocket Park,park,47.6842229,-122.3636192,,,False
+way_294624242,72nd Avenue South Street End,park,47.5115698,-122.2438128,,,False
+way_49232846,A. B. Ernst Park,park,47.6501096,-122.348787,,,False
+node_937416412,A/NT Gallery,gallery,47.6227643,-122.352986,,,False
+node_2383893059,AMcE Creative Arts,gallery,47.6247952,-122.3071318,,,False
+node_2351712305,AXIS Pioneer Square,gallery,47.5997478,-122.3339713,,,False
+way_1330250100,Accidental Park,park,47.6595178,-122.3555438,,,False
+node_2404231197,Actual,gallery,47.6109217,-122.3355117,,,False
+node_432763100,Admiral Way Viewpoint,viewpoint,47.580697,-122.3767802,,,False
+node_12160551432,Air Force One,attraction,47.5197808,-122.2999215,,,False
+way_50275581,Albert Davis Park,park,47.7201226,-122.2987514,,,False
+way_244502181,Alice Ball Park,park,47.6880327,-122.3549628,,,False
+relation_3195464,Alki Beach Park,park,47.5865545,-122.3996587,en:Alki Beach Park,Q4727699,True
+way_50275550,Alki Playground,park,47.5786098,-122.4073445,,,False
+way_50275578,Alvin Larkins Park,park,47.6142777,-122.2887078,en:Alvin Larkins Park,Q4738153,True
+way_50275547,Andover Place,park,47.5685447,-122.4096182,,,False
+node_2351711797,Antipode Gallery,gallery,47.5999358,-122.3338924,,,False
+node_12197541351,Apollo Command Module 007A,attraction,47.5181945,-122.2961596,,,False
+way_50275554,Arapahoe Triangle,park,47.6512896,-122.4091351,,,False
+way_216282720,Arcade Plaza,artwork,47.6186545,-122.3252934,,,False
+way_234810726,Argosy Cruises,attraction,47.6050575,-122.3403302,,,False
+way_486896126,Argosy Cruises - Lake Union,attraction,47.6287299,-122.3395069,,,False
+way_31323918,Arroyo Heights Park,park,47.5045986,-122.3850514,,,False
+way_339588867,Arroyos Natural Area,park,47.5066844,-122.3894887,,,False
+way_201065241,Arthur Foss,attraction,47.6281755,-122.3368578,en:Arthur Foss,Q2865102,True
+way_231761354,Atlantic Street Park,park,47.5890815,-122.3056402,,,False
+way_23615660,Aubrey Davis Park,park,47.5909824,-122.2437651,,Q6818289,True
+way_50321777,B.F. Day Playfield,park,47.656068,-122.3492304,,,False
+way_50321788,Bagley Viewpoint,viewpoint,47.6430273,-122.3184543,,,False
+way_50321787,Baker Park,park,47.6900288,-122.3748093,,,False
+way_50321784,Ballard Commons Park,park,47.6705546,-122.3854794,,Q118112792,True
+way_50321786,Ballard Corners Park,park,47.6741845,-122.3791092,,,False
+way_50321775,Ballard Playground,park,47.6727928,-122.3915621,,Q49473542,True
+way_56176619,Bamboo Park,park,47.5416615,-122.2896698,,,False
+relation_241318,Banner Way Triangles,park,47.685461,-122.3232712,,,False
+way_296586214,Bataan Park,park,47.546195,-122.368163,,,False
+way_38655779,Bayview Playground,park,47.6438366,-122.3867829,,Q49473935,True
+way_50329131,Bayview-Kinnear Park,park,47.6289939,-122.3600739,,,False
+relation_1306224,Be'er Sheva Park,park,47.5239366,-122.2630961,,Q4879959,True
+way_326456948,Beacon Place,park,47.5961468,-122.3186877,,,False
+way_294394890,Beaver Lodge Sanctuary,park,47.6427025,-122.2852379,,,False
+way_460084962,Bell Street Park,park,47.6146962,-122.3448116,,Q19866508,True
+way_50329137,Bellevue Place,park,47.627047,-122.3275719,,,False
+way_50329129,Belltown Cottage Park,park,47.6139584,-122.3509023,,,False
+way_50415041,Belvedere Park,park,47.5806678,-122.377432,,Q65032367,True
+way_50419101,Belvoir Place,park,47.6550874,-122.2832178,,,False
+node_3006173065,Beneath the Streets,attraction,47.6027458,-122.3341239,,,False
+way_231761355,Benvenuto Viewpoint,park,47.5901257,-122.303832,,,False
+way_50419096,Bergen Place,park,47.6683395,-122.384438,,Q118898176,True
+way_50419095,Bhy Kracke Park,park,47.6304167,-122.3483786,,,False
+node_12641853847,Bicentennial Park,park,47.5817041,-122.2353325,,,False
+relation_6275110,Big Finn Hill Park,park,47.717962,-122.2374297,,Q49474729,True
+node_1237958085,Birds Nest 1,viewpoint,47.6570126,-122.4219436,,,False
+node_1237958883,Birds Nest 2,viewpoint,47.6569655,-122.4216865,,,False
+way_50536563,Bitter Lake Reservoir Open Space,park,47.7309686,-122.3491868,,,False
+way_234054122,Blaine Place,park,47.626822,-122.3641266,,,False
+way_50536558,Blue Ridge Circle,park,47.704331,-122.3804545,,,False
+way_295167412,Blue Ridge Park,park,47.7018837,-122.390498,,,False
+way_295171479,Blue Ridge Places,park,47.7032028,-122.3811411,,,False
+way_50536572,Boren Place,park,47.6050784,-122.3210349,,,False
+way_234053991,Boylston Place,park,47.6098413,-122.3210654,,,False
+way_887310372,Bridge Gear Park,park,47.5718863,-122.3495143,,,False
+way_50536564,Brighton Playfield,park,47.5484082,-122.2821183,,,False
+way_397508979,Broadway Hill Park,park,47.6233522,-122.3185393,,,False
+node_2397460936,Brooke Westlund Studio and Gallery,gallery,47.6088289,-122.341386,,,False
+way_161502322,Bryant Park,park,47.6752845,-122.2837876,,,False
+way_1150308482,Building Park,park,47.660011,-122.3146994,,,False
+way_160545994,Burke Museum of Natural History and Culture,museum,47.6604219,-122.3115327,en:Burke Museum of Natural History and Culture,Q388376,True
+way_158721036,Cal Anderson Park,park,47.6170377,-122.3191695,en:Cal Anderson Park,Q12054012,True
+relation_5400618,California Place,park,47.5853949,-122.3870719,,,False
+way_160680851,Calkins Landing,park,47.5852076,-122.2530417,,,False
+relation_6135577,Campus Parkway,park,47.6560975,-122.3132684,,,False
+way_859841612,Captain's Park,park,47.523279,-122.392828,,,False
+way_9108781,Carkeek Park,park,47.7095645,-122.3708051,,Q5039739,True
+way_51475864,Carl S. English Jr. Botanical Gardens,park,47.6664676,-122.3978133,en:Carl S. English Jr. Botanical Gardens,Q5040751,True
+way_50622237,Carleton Center,park,47.6394131,-122.4064048,,,False
+way_50622236,Carleton Highlands,park,47.6500339,-122.4159133,,,False
+way_187681267,Carr Park,park,47.6494599,-122.3390672,,,False
+way_352673556,Cascade Place,park,47.6662148,-122.3581157,,,False
+way_25790355,Cascade Playground,park,47.6215682,-122.3323585,,,False
+way_215647949,Cayton Corner Park,park,47.6163778,-122.3076846,,,False
+way_80217710,Cecil Moses Memorial Park,park,47.5034356,-122.2981612,,,False
+way_50622252,Cedar Park,park,47.725843,-122.2881249,,,False
+relation_3148300,Centennial Park,park,47.6266667,-122.3706919,,Q113245056,True
+way_49747361,Center for Wooden Boats,museum,47.6271962,-122.3359006,en:Center for Wooden Boats,Q5059922,True
+way_363391793,Central Park,park,47.5634874,-122.29681,,,False
+way_50723129,Charles Richey Senior Viewpoint,park,47.5736292,-122.4163299,,,False
+way_1381831860,Cheryl Chow Park,park,47.5701877,-122.2894425,,,False
+way_161587729,Chihuly Garden and Glass,museum,47.6205353,-122.3501816,en:Chihuly Garden and Glass,Q5097315,True
+way_50783771,Chinook Beach Park,park,47.5199426,-122.2584784,,,False
+way_50786465,Christie Park,park,47.6592513,-122.3190814,,,False
+relation_5309030,City Hall Park,park,47.6021721,-122.3299559,,Q5123206,True
+way_681314682,Coast Guard Museum Northwest,museum,47.5906279,-122.3377317,,Q5138152,True
+way_51473916,College Street Park,park,47.5827049,-122.2946279,,Q115683035,True
+relation_537286,Colman Park,park,47.5857008,-122.2894697,,Q5147728,True
+way_159261992,Columbia Park,park,47.5596866,-122.2871466,,Q112999613,True
+way_51475862,Commodore Park,park,47.6653357,-122.400074,,Q5153240,True
+node_2327723393,Common Area Maintenance,gallery,47.6129014,-122.3440538,,,False
+node_2327614692,Common Objects,gallery,47.6152339,-122.3499757,,,False
+node_6926139437,Connections Museum,museum,47.5407112,-122.32325,en:Connections Museum,Q6940805,True
+way_51805194,Corliss Place,park,47.6652394,-122.3308487,,,False
+way_50723126,Cormorant Cove,park,47.570959,-122.4111932,,,False
+way_31652093,Cottage Grove Park,park,47.5543732,-122.36523,,,False
+way_51805182,Counterbalance Park,park,47.6256904,-122.3563353,,,False
+way_340196934,Cove Park,park,47.5234184,-122.3936816,,,False
+way_169907554,Cowen Park,park,47.6725935,-122.3130517,,Q49480727,True
+node_2400858994,Crane Gallery,gallery,47.6258332,-122.3583808,,,False
+way_51805195,Crescent Place,park,47.6843137,-122.3330362,,,False
+way_51805184,Crown Hill Glen,park,47.6937128,-122.381377,,,False
+way_334087229,Crown Hill Park,park,47.6969717,-122.3733922,,,False
+way_26397951,Daejeon Park,park,47.5920807,-122.3122948,,Q116263904,True
+way_51809145,Dakota Place Park,park,47.5668296,-122.3871732,,,False
+way_490021673,Dallas Avenue South Triangle,park,47.5299755,-122.3199633,,,False
+way_557154129,David Rodgers Park,park,47.6441545,-122.3595115,,Q49553136,True
+way_50419099,Day Street Boat Ramp,park,47.5904078,-122.2862162,,,False
+way_51809150,Dearborn Park,park,47.5539434,-122.2966846,,Q49482367,True
+way_31658929,Delridge Playfield,park,47.5629177,-122.3641999,,,False
+way_51809157,Denny Blaine Lake Park,park,47.6183236,-122.2849179,,,False
+relation_537268,Denny Blaine Park,park,47.6200939,-122.2806973,en:Denny Blaine Park,Q5259148,True
+way_25788265,Denny Park,park,47.6191221,-122.3410528,en:Denny Park,Q5259218,True
+way_253553517,Denny Yard,park,47.6579123,-122.3083758,,Q49482793,True
+way_1069960287,Detective Cookie Chess Park,park,47.5202185,-122.2701629,,,False
+way_36414977,Dick Thurnau Memorial Park,park,47.5035209,-122.3440474,,,False
+way_330293938,Discovery,attraction,47.6281223,-122.3363888,,,False
+relation_4874562,Discovery Park,park,47.6617956,-122.4197769,en:Discovery Park (Seattle),Q3030228,True
+node_2561809369,Discovery Portal,museum,47.6159388,-122.334652,,,False
+way_51809143,Don Armeni Boat Ramp,park,47.5925101,-122.382619,,,False
+way_26397758,Donnie Chin International Children’s Park,park,47.5968878,-122.3234461,en:Donnie Chin International Children's Park,Q63476316,True
+way_161084248,Dr. Blanche Lavizzo Park,park,47.6003102,-122.3040147,,,False
+way_26398092,Dr. Jose Rizal Park,park,47.5929318,-122.3185476,en:Dr. Jose Rizal Park,Q7339078,True
+way_31658933,Dragonfly Garden,park,47.5668079,-122.3675817,,,False
+way_328507173,Duwamish,attraction,47.6281823,-122.3365287,en:Duwamish (fireboat),Q5317641,True
+way_391097882,Duwamish Garden,park,47.5012124,-122.2896369,,,False
+way_155090538,Duwamish Hill Preserve,park,47.5016957,-122.2856132,,,False
+way_80061506,Duwamish Park,park,47.4985154,-122.2794294,,,False
+way_887310373,Duwamish River People’s Park and Shoreline Habitat,park,47.524657,-122.3104957,,,False
+way_51809148,Duwamish Waterway Park,park,47.531284,-122.3195221,,,False
+way_31696963,E.C. Hughes Playground,park,47.5327995,-122.3695304,,,False
+way_293941439,East Allison Street End,park,47.6492219,-122.3249618,,,False
+way_293941088,East Boston Street End,park,47.6382815,-122.329543,,,False
+relation_3112036,East Duwamish Greenbelt,park,47.5778373,-122.3173647,,Q7743834,True
+way_293941671,East Edgar Street End,park,47.6444721,-122.3165202,,,False
+way_306759592,East Gateway Park,park,47.6350542,-122.3012407,,,False
+way_56241421,East Hamlin Street End,park,47.6456238,-122.3272457,,,False
+way_293941656,East Hamlin Street End,park,47.6456212,-122.3162789,,,False
+way_1374869283,East Harrison Street End,park,47.6226359,-122.282662,,,False
+way_294466965,East Highland Drive Street End,park,47.6297215,-122.278498,,,False
+way_294466964,East Lee Street End,park,47.6309439,-122.2772069,,,False
+way_293941212,East Louisa Street End,park,47.6419956,-122.3295418,,,False
+way_294859341,East Mercer Street End,park,47.6253708,-122.2822488,,,False
+way_40831086,East Montlake Park,park,47.6461291,-122.3003945,,Q5329008,True
+way_294467345,East Olive Lane Street End,park,47.6164547,-122.2802042,,,False
+way_385181766,East Pine Street End,park,47.615213,-122.2810137,,,False
+node_1724758561,East Portal View,viewpoint,47.5904234,-122.2889593,,,False
+way_50419098,East Portal View,park,47.5903384,-122.2877286,,,False
+way_294466966,East Prospect Street End,park,47.6285399,-122.2792073,,,False
+way_47570199,East Queen Anne Playfield,park,47.6361385,-122.353801,,,False
+way_293941621,East Shelby Street End,park,47.6469228,-122.3163019,,,False
+way_335080503,Eastlake Triangle,park,47.6281619,-122.3290237,,,False
+way_234058699,Eastmont Place,park,47.6377206,-122.4055683,,,False
+node_458642877,Ella Bailey Overlook,viewpoint,47.6402026,-122.3907097,,,False
+way_41293170,Ella Bailey Park,park,47.6405884,-122.3911466,,,False
+node_544331649,Elliott Bay Overlook,viewpoint,47.6315253,-122.3957251,,,False
+way_51870593,Emma Schmitz Memorial Overlook,park,47.5629477,-122.4057218,,,False
+way_51870591,Endolyne Park,park,47.5144242,-122.3943349,,,False
+way_54882924,Ercolini Park,park,47.5614787,-122.3931399,,,False
+way_414515054,Fairmount Park,park,47.5798547,-122.3822557,,,False
+way_32123475,Fairmount Playfield,park,47.5540589,-122.3805354,,,False
+way_445746567,Fairview Avenue East Street End,park,47.6433589,-122.3286372,,,False
+way_13515109,Fairview Park,park,47.647633,-122.3249831,en:Fairview Park (Seattle),Q5430844,True
+relation_5900477,Fairweather Nature Preserve,park,47.637794,-122.2358997,,,False
+way_432237209,Fauntleroy Creek Ravine,park,47.5224561,-122.3922683,,,False
+way_31112354,Fauntleroy Park,park,47.5191583,-122.382812,,Q5438243,True
+way_237315576,Fauntleroy Place,park,47.5626739,-122.3797949,,,False
+relation_971479,Ferdinand Street Boat Launch,park,47.5575036,-122.2625015,,,False
+way_52128533,Firehouse Mini Park,park,47.6084441,-122.3085026,,,False
+way_145497634,First Hill Park,park,47.5823049,-122.2434564,,,False
+way_52128532,First Hill Park,park,47.6119131,-122.3255377,,Q111146019,True
+node_3413278212,Fish Ladder Viewing Room,attraction,47.6646617,-122.3974596,,,False
+way_419546353,Fletcher Place,park,47.5191149,-122.2615043,,,False
+way_161084252,Flo Ware Park,park,47.5995597,-122.2958881,,,False
+way_448891735,Fogue Studios and Gallery,gallery,47.5527689,-122.3208913,,,False
+node_14104352506,Fourth & Madison Plaza,park,47.6052002,-122.3332622,,,False
+node_11784678014,Frankie Feetsplinter,attraction,47.6684912,-122.3925797,,,False
+way_1047589737,Franklin Landing,park,47.5708518,-122.2370639,,,False
+way_49734703,Franklin Place,park,47.6283791,-122.3595606,,,False
+relation_7152576,Freeway Park,park,47.6100227,-122.3309783,en:Freeway Park,Q5501246,True
+way_8097422,Fremont Canal Park,park,47.6518509,-122.3576645,,,False
+way_32527194,Fremont Peak Park,park,47.6610948,-122.356674,,Q5501614,True
+way_52135055,Frink Park,park,47.5985076,-122.2905123,en:Frink Park,Q5504617,True
+way_296114452,Fritz Hedges Waterway Park,park,47.6522827,-122.3161619,en:Fritz Hedges Waterway Park,Q105343857,True
+way_52135059,Froula Park,park,47.6806998,-122.3137087,,Q49492295,True
+relation_3185569,Frye Art Museum,museum,47.607186,-122.3241374,,Q5506587,True
+way_231761360,Future Sister City Park,park,47.5899465,-122.3089329,,,False
+node_2350548356,Gallery B612,gallery,47.5854742,-122.334488,,,False
+node_2351723987,Gallery Erato,gallery,47.5996714,-122.3343866,,,False
+node_2351695724,Gallery No. 85,gallery,47.6016147,-122.3349807,,,False
+way_160646665,Garfield Landing,park,47.5835731,-122.2525164,,,False
+way_52201954,Garfield Playfield,park,47.6071669,-122.301325,,,False
+relation_1047789,Gas Works Park,park,47.6456694,-122.3355167,,Q5526323,True
+node_2400948772,Gates Foundation Visitor Center,museum,47.6227967,-122.3472514,,,False
+relation_11758492,Gemenskap Park,park,47.6723601,-122.3735453,,,False
+node_12197541356,Gemini Capsule,attraction,47.5181676,-122.2963821,,,False
+relation_2132448,Genesee Park and Playfield,park,47.5654022,-122.2803493,,,False
+way_1216391547,Georgetown Parklet,park,47.54428,-122.3211659,,,False
+way_52141605,Georgetown Playfield,park,47.5515674,-122.321338,,,False
+way_460348213,Georgetown Steam Plant,museum,47.5428383,-122.316298,en:Georgetown Steam Plant,Q5547045,True
+way_52324869,Gerber Park,park,47.6074004,-122.2965459,,,False
+way_726576967,Gilman Avenue West Street End,park,47.6660624,-122.4024787,,,False
+way_52324866,Gilman Playground,park,47.667294,-122.3696853,,Q49493835,True
+way_1305995983,Glendale Forest,park,47.5109909,-122.3225427,,,False
+way_159483662,Golden Gardens Park,park,47.6922134,-122.4022845,,Q5579416,True
+way_56241424,Good Turn Park,park,47.6506337,-122.3236381,,,False
+way_52324868,Grand Army of the Republic Cemetery,park,47.6364435,-122.316315,,,False
+node_2351712431,Gray Sky,gallery,47.5994408,-122.333962,,,False
+relation_6580044,Green Lake Park,park,47.6777381,-122.3364134,,Q123146717,True
+node_2420103609,Greenwood Arts Collective,gallery,47.6916588,-122.3555465,,,False
+way_161365561,Greenwood Park,park,47.6930539,-122.3506076,,,False
+way_332305533,Greenwood Triangle,park,47.6689807,-122.3611067,,,False
+way_31651656,Greg Davis Park,park,47.5545665,-122.3665821,,,False
+way_56073115,Groveland Park,park,47.5511937,-122.2338396,,Q49496630,True
+way_460084687,Growing Vine Street Headwaters Park,park,47.6182471,-122.3462022,,,False
+way_52496966,Hamilton Viewpoint Park,park,47.5916309,-122.3845994,,Q5645229,True
+way_1205283469,Harbour Cruise,attraction,47.607237,-122.3463254,,,False
+way_52969833,Harrison Ridge Greenbelt,park,47.6196145,-122.2907165,,,False
+node_6482263651,Harry Partch Instrumentarium,attraction,47.6575329,-122.305622,,,False
+relation_5415513,Harvard-Miller/Roanoke Annex,park,47.641328,-122.3217043,,,False
+way_54029687,Henry Art Gallery,museum,47.6565186,-122.3117369,en:Henry Art Gallery,Q5717411,True
+node_13800006387,Henry M. Jackson Viewpoint,viewpoint,47.6597386,-122.4135556,,,False
+relation_1240950,Herring's House Park,park,47.5622083,-122.3503471,,,False
+way_53610784,Hiawatha Playfield,park,47.5782409,-122.3849435,,,False
+node_13768625383,Hiba Jameel,gallery,47.6003469,-122.3353807,,,False
+way_174696307,High Point Commons Park,park,47.5455132,-122.3721009,,,False
+way_31697823,High Point Community Center and Playfield,park,47.5403052,-122.3734781,,,False
+way_296586211,High Point Pond Park,park,47.5491164,-122.370184,,,False
+way_358944270,Highland Drive Parkway,park,47.6298748,-122.3530437,,,False
+way_333892011,Highland Place,park,47.6296602,-122.3554945,,,False
+way_26397746,Hing Hay Park,park,47.5985967,-122.3257164,,Q14713670,True
+way_292961531,Hiram M. Chittenden Locks,attraction,47.665985,-122.3956858,,,False
+way_53788275,Historic Carousel,attraction,47.6701906,-122.3520677,,,False
+way_54905019,Hitt's Hill Park,park,47.5541094,-122.2848166,,,False
+way_1308037479,Hoa Mai Park,park,47.5987518,-122.315992,,,False
+way_54905018,Homer Harris Park,park,47.6173304,-122.3010134,,,False
+way_54905017,Horton Hill Corridor,park,47.5737495,-122.2872666,,,False
+way_54905008,Howell Park,park,47.6175293,-122.2805119,,,False
+node_2351730662,Howell Pells Gallery,gallery,47.5964522,-122.33394,,,False
+way_77303369,Hubbard Homestead Park,park,47.7100296,-122.3246782,,,False
+way_54905011,Hunter Boulevard,park,47.5734303,-122.28498,,,False
+way_294897971,Hyde Place,park,47.6323146,-122.2829347,,,False
+way_32144206,I-5 Colonnade Park,park,47.6350441,-122.3235136,,Q5967559,True
+relation_6057934,Interlaken Park,park,47.637509,-122.3084116,,Q6046866,True
+way_35352476,International Fountain,attraction,47.622503,-122.352025,,Q23132549,True
+relation_7805102,International Peace Grove,park,47.6561335,-122.3160846,,,False
+way_55174405,Inverness Ravine,park,47.6911018,-122.2807021,,,False
+relation_7303423,Jack Block Park,park,47.5837467,-122.3701339,,Q6111303,True
+relation_3209548,Jack Perry Memorial Park,park,47.5879166,-122.3410026,,,False
+way_1251841258,Jack and Irene Curran Fountain Plaza,park,47.7131478,-122.3380748,,,False
+way_56176615,Japanese Garden,attraction,47.6298357,-122.2971121,en:Seattle Japanese Garden,Q7442119,True
+relation_537386,Jefferson Park,park,47.5683026,-122.3098298,en:Jefferson Park (Seattle),Q12060863,True
+way_231761377,Jimi Hendrix Park,park,47.5889157,-122.3008538,,Q16892905,True
+way_56176612,John C. Little Senior Park,park,47.5386148,-122.2865026,,,False
+relation_6077383,Juanita Woodlands Park,park,47.7067277,-122.2377431,,,False
+way_231761365,Judge Charles M. Stokes Overlook,park,47.5917376,-122.3071269,,,False
+relation_4758992,Judkins Park and Playfield,park,47.593572,-122.3039944,,,False
+way_296586210,Judy Fey Park,park,47.548094,-122.3728811,,,False
+way_305635843,Julia Lee's Park,park,47.6222938,-122.2964913,,,False
+way_56176621,Junction Plaza,park,47.5612659,-122.3858488,,,False
+way_366749670,Katharine Colman Triangle,park,47.5209579,-122.3877604,,,False
+node_693337509,Kerry Park,viewpoint,47.6294074,-122.3599259,,,False
+way_49734702,Kerry Park,park,47.629364,-122.3598957,en:Kerry Park,Q6394618,True
+way_56178741,Keystone Place,park,47.6702859,-122.3337544,,,False
+way_52128531,Kilbourne Park,park,47.5212728,-122.3883354,,,False
+way_49321099,Kinnear Park,park,47.6272754,-122.3674649,,Q6414047,True
+way_56178744,Kinnear Place,park,47.6261437,-122.357183,,,False
+way_360433186,Kirke Park,park,47.6804951,-122.3680136,,,False
+way_191328703,Kite Hill,viewpoint,47.6453173,-122.3363568,,,False
+way_56178742,Kiwanis Memorial Preserve Park,park,47.6623084,-122.4008724,,Q6418856,True
+way_56178745,Kiwanis Ravine Overlook,park,47.6602127,-122.4030197,,,False
+node_356550191,Klondike Gold Rush National Historical Park,museum,47.599381,-122.331864,,,False
+way_25793222,Kobe Terrace Park,park,47.6008718,-122.3245883,,Q6424338,True
+node_11555403814,Koplin Del Rio Gallery,gallery,47.5482745,-122.3162803,,,False
+node_14319963801,Kramer Creek,park,47.7098273,-122.298522,,,False
+node_12197541342,LEM,attraction,47.5180801,-122.2961157,,,False
+way_293126948,Lake City Beach Park,park,47.7229617,-122.2810897,,Q22073393,True
+way_1230957069,Lake City Living Memorial Triangle,park,47.7168921,-122.2837501,,,False
+way_1159825001,Lake City Memorial Triangle,park,47.7188414,-122.295279,,,False
+way_50275579,Lake City Mini-Park,park,47.7191275,-122.295869,,,False
+way_56395172,Lake People (Xacua'bs) Park,park,47.5690993,-122.2919538,,Q6477347,True
+relation_907023,Lake Union Park,park,47.6270221,-122.3377506,,Q6478207,True
+node_3667766956,Lake View Point,viewpoint,47.6445799,-122.334518,,,False
+relation_5141519,Lake Washington Boulevard,park,47.5668152,-122.2727813,,Q14713785,True
+way_56395183,Lakeridge Park,park,47.506247,-122.2476664,,Q49513893,True
+way_56395176,Lakeridge Playfield,park,47.5104257,-122.2467635,,,False
+way_52969836,Lakeview Park,park,47.6222138,-122.284515,,Q14713787,True
+way_295867553,Lakeview Place,park,47.6293466,-122.3256213,,Q16893950,True
+way_159261821,Lakewood Playground,park,47.5588269,-122.2700841,,,False
+way_56395162,Lakewood Triangle,park,47.576093,-122.2837102,,,False
+way_294898046,Lambert Place,park,47.6320106,-122.2838066,,,False
+way_56395171,Landing Parkway,park,47.5733117,-122.2818831,,,False
+way_53589176,Laurelhurst Playfield,park,47.659869,-122.2781096,,,False
+way_56629212,Laurelhurst Triangle,park,47.6526794,-122.2774805,,,False
+node_14109170433,Laurelhurst Triangle,park,47.6526865,-122.2774615,,,False
+relation_629980,Lawton Park,park,47.6553082,-122.3914657,,,False
+node_1237960512,Lawton Point,viewpoint,47.656408,-122.4205355,,,False
+node_356549619,Leif Erikson Statue,attraction,47.6798526,-122.4059481,,Q118290248,True
+relation_2518718,Leschi Park,park,47.6009441,-122.2878047,,Q6530305,True
+way_56629230,Leschi-Lake Dell Natural Area,park,47.6048377,-122.2873342,,,False
+way_56629389,Lewis Park,park,47.5928142,-122.3145681,,,False
+way_34150701,Licton Springs Park,park,47.6984773,-122.3386678,,,False
+way_56073097,Lincoln Landing,park,47.5921975,-122.2376474,,,False
+way_31065701,Lincoln Park,park,47.5313949,-122.3971535,en:Lincoln Park (Seattle),Q6550922,True
+way_36413699,Linden Orchard Park,park,47.6780488,-122.3477031,,,False
+way_56393779,Little Brook Park,park,47.7313822,-122.294564,,,False
+way_174195377,Llandover Woods,park,47.7332385,-122.363683,,Q14923125,True
+node_9464767924,Lockheed 1049G Super Constellation,attraction,47.5187128,-122.2960379,,,False
+way_1470160602,Lockheed SR-71 Blackbird,attraction,47.5178329,-122.2964044,,,False
+way_233293332,Log House Museum,museum,47.5775947,-122.4109499,,,False
+node_5718338235,Lookout,viewpoint,47.5135968,-122.2680225,,,False
+node_1237943012,Lookout Bench,viewpoint,47.6597206,-122.4286843,,,False
+way_201065094,Lotus,attraction,47.6281187,-122.3362705,,Q11707795,True
+node_10935410391,Louisa Boren Overlook,viewpoint,47.6345142,-122.312497,,,False
+way_50536573,Louisa Boren Park,park,47.635301,-122.3116852,,Q6688498,True
+way_31870314,Lowman Beach Park,park,47.5401693,-122.39707,,,False
+way_53588536,Loyal Heights Playfield,park,47.6841067,-122.3832472,,Q49520004,True
+way_172886452,Luna Park Pier,park,47.5952799,-122.3875173,,,False
+way_56241429,Lynn Street Park,park,47.6397871,-122.3295835,,,False
+way_237316121,MV Skansonia,attraction,47.6527715,-122.3262714,,,False
+way_405412059,MacDonald Memorial Preserve,park,47.7132981,-122.2466565,,,False
+way_62207148,MacLean Park,park,47.6363171,-122.3454348,,,False
+relation_295534,Madison Park,park,47.6357557,-122.2773145,,Q6728065,True
+way_56178459,Madison Park North Beach,park,47.6390888,-122.2767595,,,False
+relation_5268441,Madison Valley Stormwater Project,park,47.6223746,-122.2936596,,,False
+way_57522839,Madrona Briar Patch,park,47.61523,-122.2842718,,,False
+relation_537269,Madrona Park,park,47.6091127,-122.2831595,en:Madrona Park (Seattle),Q6728670,True
+way_30199408,Madrona Playground,park,47.6110056,-122.2899036,,,False
+relation_5141528,Magnolia Boulevard,park,47.639232,-122.4069676,,,False
+way_346054754,Magnolia Manor Park,park,47.6513987,-122.3918426,,,False
+relation_812874,Magnolia Park,park,47.6337038,-122.3970718,,Q16894471,True
+way_37094857,Maple Leaf Community Gardens,park,47.7029441,-122.3220956,,,False
+way_290617734,Maple Leaf Reservoir Park,park,47.6905726,-122.3154867,,,False
+way_1338421684,Maple Park,park,47.5650633,-122.2970502,,,False
+relation_897752,Maple School Ravine,park,47.5503781,-122.3077141,,,False
+way_53608260,Maple Wood Playfield,park,47.5600986,-122.3187232,,,False
+way_57850379,Marra-Desimone Park,park,47.5215763,-122.3277397,,Q6772773,True
+way_57637326,Marshall Park,park,47.6294821,-122.3668675,,Q14713805,True
+way_1527988988,Marshall Reserve,park,47.5940361,-122.3864117,,,False
+way_57850373,Martha Washington Park,park,47.5423292,-122.260183,,,False
+way_51473915,Martin Luther King Junior Civil Rights Memorial Park,park,47.5824243,-122.297246,,,False
+way_57883622,Marvin's Garden,park,47.6679636,-122.3850032,,,False
+relation_454191,Matthews Beach Park,park,47.6955833,-122.2741295,,Q14713809,True
+way_52563647,Mayfair Park,park,47.6432172,-122.3533218,,,False
+way_333322602,McClellan Place,park,47.5787379,-122.3119157,,,False
+node_9464767925,McDonnell Douglas F/A-18A Hornet,attraction,47.5173166,-122.2965004,,,False
+relation_5399990,McGilvra Boulevard,park,47.6270306,-122.2825961,,,False
+way_57883627,McGilvra Place,park,47.614275,-122.3131029,,,False
+way_57883629,McGraw Square,park,47.6130637,-122.3373318,,Q21016048,True
+way_51870594,Me-Kwa-Mooks Park,park,47.5629101,-122.4041194,,Q6802889,True
+way_54394873,Meadowbrook Playfield,park,47.7058755,-122.2935274,,Q49524159,True
+way_31712713,Meadowbrook Pond,park,47.7060463,-122.2887726,,,False
+relation_6234540,Medina Beach Park,park,47.6153946,-122.2391347,,,False
+way_56073104,Mercerdale Park,park,47.5809419,-122.2349406,,,False
+way_51805187,Meridian Playground,park,47.6640571,-122.3320727,,,False
+node_2404269534,Michael Birawer Gallery,gallery,47.6047887,-122.336573,,,False
+way_1470376109,Midnight Express,attraction,47.5202497,-122.3017318,,,False
+way_49749536,Miller Playfield,park,47.6215357,-122.3060431,,,False
+way_49749535,Miller Triangle,park,47.6203481,-122.3055753,,,False
+way_34150971,Mineral Springs Park,park,47.7059508,-122.3371668,,,False
+way_1029436376,Mini Mart City Park,park,47.5441457,-122.3191901,,,False
+way_161587742,MoPOP: Museum of Pop Culture,museum,47.6214966,-122.3482383,en:Museum of Pop Culture,Q1384356,True
+relation_18297779,Montlake Cut,park,47.6475638,-122.3048273,,,False
+way_40833029,Montlake Playfield,park,47.6420945,-122.3091235,,Q6906051,True
+way_339596621,Morgan Junction Park,park,47.5457669,-122.3875947,,,False
+relation_537429,Mount Baker Boulevard,park,47.5770852,-122.2921856,,,False
+node_5695306873,Mount Baker Center For The Arts,gallery,47.5771954,-122.2975592,,,False
+relation_537288,Mount Baker Park,park,47.5810627,-122.288165,,Q49528855,True
+way_57885591,Mount Baker Ridge Viewpoint,park,47.5904541,-122.2893596,,,False
+way_57885587,Mount Claire Park,park,47.5806915,-122.2864297,,,False
+way_230598416,Mt. Baker Ridge Viewpoint,park,47.5899926,-122.2926241,,,False
+way_296586217,Mulberry Park,park,47.5431663,-122.3726769,,,False
+relation_6445053,Museum of Flight,museum,47.5187586,-122.2977044,en:Museum of Flight,Q1402597,True
+node_4346366056,Museum of History and Industry,museum,47.6275114,-122.3367506,en:Museum of History & Industry,Q6940877,True
+node_2404244825,Museum of Illusions,museum,47.6096276,-122.334395,,,False
+relation_3148301,Myrtle Edwards Park,park,47.6186091,-122.3602073,,Q6948614,True
+relation_12280928,Myrtle Reservoir Park,park,47.5401441,-122.3776357,,,False
+way_57885588,Nantes Park,park,47.5795277,-122.3971376,,,False
+way_438457488,National Nordic Museum,museum,47.6682544,-122.3917749,en:National Nordic Museum,Q7050698,True
+node_11945106816,Nepantla Cultural Arts Gallery,gallery,47.5187193,-122.3561185,,,False
+way_59037675,Nora's Woods,park,47.6087606,-122.2945973,,Q18354271,True
+way_38505324,North 125th Street End,park,47.7195725,-122.3360354,,,False
+relation_13153167,North Beach Park & Natural Area,park,47.6951429,-122.3896905,,,False
+relation_13155378,North Beach Ravine,park,47.6960558,-122.3948751,,,False
+way_12908403,North Passage Point Park,park,47.6540211,-122.3223636,en:North Passage Point Park,Q12064411,True
+way_703793244,North Shorewood Park,park,47.5128184,-122.3618398,,,False
+way_53594531,Northacres Park,park,47.7215329,-122.3268782,en:Northacres Park,Q7057551,True
+way_1450143407,Northeast 31st Street End (East),park,47.6505538,-122.2757917,,,False
+way_1450143406,Northeast 31st Street End (West),park,47.6496044,-122.2782889,,,False
+way_293126299,Northeast 43rd Street End,park,47.659348,-122.2684531,,,False
+way_59037674,Northeast 60th Street Park,park,47.6711205,-122.3225352,,,False
+way_35090134,Northgate Park,park,47.7057013,-122.322458,,,False
+way_160544280,Northlake Park,park,47.6543794,-122.3208967,,,False
+way_237315577,Northwest 60th Street Viewpoint,park,47.6723047,-122.4061514,,,False
+way_158605688,Northwest African American Museum,museum,47.5891416,-122.3018584,,Q7059902,True
+way_436763068,Northwest Seaport,museum,47.628166,-122.3366463,en:Northwest Seaport,Q7060198,True
+relation_19175945,O.O. Denny Park,park,47.7099999,-122.2493114,,Q49533749,True
+node_14027816501,Occidental Fine Arts Center,gallery,47.5995732,-122.3331248,,,False
+node_2351712318,Occidental Gallery,gallery,47.5997569,-122.3331212,,,False
+way_174692555,Occidental Square,park,47.6004637,-122.3331469,,Q7075692,True
+node_14109170432,Olga Park,park,47.6710202,-122.312281,,,False
+relation_7406606,Olympic Sculpture Park,park,47.6162605,-122.3557402,en:Olympic Sculpture Park,Q7089122,True
+node_12148056155,Onyx Fine Art Gallery,gallery,47.6127078,-122.3354719,,,False
+node_4336174232,Open Water Park,park,47.6299101,-122.3859584,,,False
+way_59877064,Orchard Street Ravine,park,47.5383244,-122.3800775,,,False
+way_56176610,Othello Playground,park,47.5361441,-122.2780661,,,False
+node_5718337803,Overlook,viewpoint,47.5128989,-122.266212,,,False
+way_37623649,Oxbow Park,park,47.5449836,-122.3215699,,Q7115141,True
+way_394955903,Pacific Science Center,museum,47.6194208,-122.3513857,en:Pacific Science Center,Q3848341,True
+way_834352188,Park Drive South Street End,park,47.5238996,-122.2614495,,,False
+way_307654911,Park Home Circle,park,47.6700425,-122.3054724,,,False
+relation_3151478,Parkmont Place,park,47.6400935,-122.4101546,,,False
+way_50622238,Parque Libertad,park,47.5268615,-122.3252032,,,False
+way_253553527,Parrington Lawn,park,47.6581284,-122.3108468,,,False
+way_57637336,Parsons Gardens,park,47.6298499,-122.3660956,,Q24191211,True
+way_50536576,Pathways Park,park,47.6665495,-122.2827083,,,False
+way_49668026,Peace Park,park,47.6556509,-122.3195768,en:Peace Park (Seattle),Q7157416,True
+way_59914507,Pelly Place Natural Area,park,47.5415049,-122.3932162,,,False
+way_32869952,Penguin Park,park,47.696957,-122.2878665,,,False
+way_58363993,Peppi's Playground,park,47.6027057,-122.2905291,,,False
+way_334438372,Perkins Place,park,47.6813463,-122.3155369,,,False
+way_57391649,Pier 62,park,47.6084999,-122.3448246,,,False
+node_5813034353,Pier 70 Viewpoint,viewpoint,47.6149211,-122.3573479,,,False
+way_166768711,Pigeon Point Park,park,47.5623027,-122.3575833,,,False
+way_363400641,Pike Place Market,attraction,47.6094862,-122.3416735,en:Pike Place Market,Q1373418,True
+way_53590572,Pinehurst Playground,park,47.7164312,-122.314645,,Q49542958,True
+way_42512155,Pinehurst Pocket Park,park,47.7141781,-122.3082336,,,False
+way_52781879,Pioneer Square,attraction,47.6021431,-122.3338227,,,False
+way_52782041,Pioneer Square Pergola,attraction,47.6018606,-122.3339231,en:Pioneer Square pergola,Q61750565,True
+way_60007122,Plum Tree Park,park,47.6170604,-122.2990774,,,False
+relation_933974,Plymouth Pillars Park,park,47.6140048,-122.3292931,,Q110911042,True
+way_1096230137,Portage Bay Vista,park,47.6518681,-122.3124295,,,False
+way_52324870,Powell Barnett Park,park,47.6052057,-122.2960247,,,False
+way_25807866,Pratt Park,park,47.6008341,-122.307676,,,False
+way_237315578,Prefontaine Place,park,47.6018685,-122.3309121,,,False
+way_60007123,Prentis I. Frazier Park,park,47.622909,-122.3015959,,,False
+way_50275556,Pritchard Island Beach,park,47.5286991,-122.2629073,,,False
+way_160688701,Proctor Landing,park,47.5818752,-122.2518777,,,False
+node_4217400413,Public Market Clock,attraction,47.6085383,-122.3406591,,,False
+way_346947703,Public Waterway 17,park,47.6515554,-122.3291189,,,False
+way_435198163,Puget Boulevard Commons,park,47.555107,-122.3643001,,,False
+relation_2223275,Puget Creek Greenspace,park,47.5500363,-122.3584823,,,False
+way_166768713,Puget Park,park,47.5578805,-122.3566372,,,False
+way_335772130,Puget Ridge Edible Park,park,47.5539214,-122.3577083,,,False
+relation_5342294,Queen Anne Boulevard,park,47.6374127,-122.3584343,en:Queen Anne Boulevard,Q7270207,True
+node_12854477477,RE-PC Computer Museum,museum,47.5886384,-122.3267139,,,False
+way_409613877,Railroad Park,park,47.6411069,-122.34228,,,False
+node_8409709901,Rainbow Point,viewpoint,47.6825377,-122.3205062,,,False
+way_60116526,Rainbow Point,park,47.6825199,-122.3201892,,,False
+way_1387352098,Rainier Beach Pickleball Courts,park,47.5239595,-122.2735888,,,False
+way_60116525,Rainier Beach Playfield,park,47.5249079,-122.2729777,,,False
+relation_12733905,Ravenna Park,park,47.6710508,-122.306602,en:Ravenna Park,Q7296467,True
+way_347335100,Ravenna Park Triangle,park,47.6681725,-122.3035134,,,False
+way_88794169,Ravenna Woods,park,47.6626433,-122.3031017,,,False
+way_60193646,Ravenna-Eckstein Park,park,47.6769289,-122.3050133,,,False
+node_8674576761,Reading Room,attraction,47.6558195,-122.3084839,,,False
+node_12197541348,Resurs-500 Descent Module,attraction,47.5182135,-122.2964438,,,False
+way_166768715,Riverview Playfield,park,47.5391925,-122.3488229,,Q49551701,True
+way_419546358,Roanoke Landing,park,47.5956614,-122.2464121,,,False
+way_56073096,Roanoke Park,park,47.5938381,-122.2456116,,,False
+way_13801411,Roanoke Park,park,47.6438532,-122.3202218,,Q7339791,True
+way_445746568,Roanoke Street Mini Park,park,47.6431336,-122.3289309,,,False
+way_40819484,Rogers Playground,park,47.642615,-122.3251949,,,False
+way_32526883,Ross Playground,park,47.6597111,-122.3613292,,,False
+node_754182049,Rotary Viewpoint,viewpoint,47.560967,-122.375682,,,False
+way_31659491,Rotary Viewpoint,park,47.560255,-122.3757946,,,False
+relation_941008,Roxhill Park,park,47.5192125,-122.3686365,,,False
+way_332494497,Ruby Chow Park,park,47.546476,-122.3150989,,,False
+node_13503327214,Rumford Beach,park,47.5678938,-122.2706218,,,False
+way_1119200257,SUN Park,park,47.6632903,-122.2771314,,,False
+way_60517403,Sacajawea Playground,park,47.6972042,-122.3081702,,,False
+relation_5630068,Saint Edward State Park,park,47.7317443,-122.2546521,en:Saint Edward State Park,Q7401195,True
+way_295867977,Saint Mark's Greenbelt,park,47.6310695,-122.3219852,,Q7589959,True
+way_53533391,Sakuma Viewpoint,park,47.6516726,-122.3148848,,,False
+way_53600070,Salmon Bay Park,park,47.6795193,-122.3821558,,Q49556453,True
+way_887429738,Salmon Cove Park and Shoreline Habitat,park,47.510789,-122.3031159,,,False
+way_166425180,Salmon Creek Park,park,47.4980171,-122.3430745,,,False
+way_35157179,Salmon Creek Ravine Park,park,47.4906533,-122.3571812,,,False
+relation_4759129,Sam Smith Park,park,47.5901042,-122.2979189,,Q115951485,True
+way_360578762,Sandel Park,park,47.6951301,-122.3587048,,,False
+node_4217428597,Sanitary Market Building,attraction,47.6095107,-122.3409804,,,False
+way_296586218,School House Park,park,47.5424402,-122.3737786,,,False
+way_49830903,Seacrest Park,park,47.5889246,-122.3796806,,,False
+relation_16051213,Seattle Aquarium,aquarium,47.607867,-122.3430313,en:Seattle Aquarium,Q4849544,True
+node_1851741441,Seattle Art Museum,museum,47.6077008,-122.3385575,en:Seattle Art Museum,Q1816301,True
+node_4840570400,Seattle Artist Co-op,gallery,47.6914343,-122.355109,,,False
+way_36839785,Seattle Asian Art Museum,museum,47.6302816,-122.3141762,en:Seattle Asian Art Museum,Q836066,True
+way_4755066,Seattle Center,attraction,47.6220035,-122.3515445,en:Seattle Center,Q3044487,True
+node_2494550791,Seattle Children's Museum,museum,47.621462,-122.3509886,en:Seattle Children's Museum,Q7442070,True
+way_737732644,Seattle Children's Playgarden,park,47.5872796,-122.3018855,,,False
+way_432313075,Seattle Glassblowing Studio,attraction,47.6156094,-122.3429686,,,False
+way_1582075567,Seattle Great Wheel,attraction,47.6061406,-122.3425835,en:Seattle Great Wheel,,True
+node_1809238334,Seattle Great Wheel,attraction,47.6061669,-122.3424999,en:Seattle Great Wheel,Q7442108,True
+node_4829362480,Seattle Municipal Tower Gallery,museum,47.6050474,-122.3295578,,,False
+node_2867170764,Seattle Pinball Museum,museum,47.5980084,-122.3248559,,,False
+node_4147984989,Seattle Presents,museum,47.6050663,-122.3300364,,,False
+way_118121998,Seattle University Park,park,47.6071287,-122.3174645,,,False
+way_56073100,Secret Park,park,47.5865739,-122.2484915,,,False
+way_31324455,Seola Park,park,47.5007958,-122.3734449,,Q49559680,True
+way_159118102,Seven Hills Park,park,47.6178969,-122.3118312,,,False
+relation_971480,Seward Park,park,47.5549333,-122.2527556,en:Seward Park (Seattle),Q14713892,True
+way_193501402,Shaffer Park,park,47.5429156,-122.2942111,,,False
+way_166425181,Shorewood Park,park,47.4968574,-122.3678375,,,False
+way_56395184,Sierra Place,park,47.573278,-122.2824288,,,False
+node_4118274014,Sky View Observatory,attraction,47.6045392,-122.3308714,,,False
+way_87662538,Skyway Park,park,47.4934719,-122.2435734,,,False
+way_56073084,Slater Park,park,47.5842019,-122.2526924,,,False
+relation_453685,Smith Cove Park,park,47.6324368,-122.3864078,,,False
+node_4802016942,Smith Tower Observatory,attraction,47.6020211,-122.331868,,,False
+way_31870424,Solstice Park,park,47.5364349,-122.390517,,,False
+way_66649040,Soundview Terrace,park,47.6409027,-122.3714446,,,False
+way_1155916210,Soundway Park,park,47.5440969,-122.3489797,,,False
+way_184544066,South Atlantic Street End,park,47.5887806,-122.2853426,,,False
+way_294615043,South Brighton Street End,park,47.5415227,-122.2604141,,,False
+way_294623935,South Carver Street End,park,47.5194009,-122.2571541,,,False
+way_184539622,South Charles Street End,park,47.5945798,-122.2871124,,,False
+way_184539827,South Dearborn Street End,park,47.5957488,-122.2868402,,,False
+way_294615041,South Eddy Street End,park,47.5449347,-122.2575122,,,False
+way_294615040,South Holgate Street End,park,47.5864974,-122.285926,,,False
+way_294469893,South Irving Street End,park,47.5910723,-122.2866437,,,False
+way_185035547,South Jackson Street End,park,47.5991001,-122.2858853,,,False
+way_184543513,South Judkins Street End,park,47.5922497,-122.2869161,,,False
+way_184620777,South King Street End,park,47.5979042,-122.2864238,,,False
+way_294469891,South Main Street End,park,47.6001277,-122.2855246,,,False
+way_184544522,South Massachusetts Public Shore,park,47.5876444,-122.2856014,,,False
+way_184543442,South Norman Street End,park,47.5934026,-122.2873387,,,False
+way_66649038,South Park Meadow,park,47.5208101,-122.3236411,,,False
+way_50622242,South Park Playground,park,47.5279806,-122.3243349,,,False
+way_1463243929,South Park Plaza,park,47.5279774,-122.3153948,,,False
+way_1448489203,South Park Pump Station Park,park,47.5344951,-122.3254205,,,False
+way_13513921,South Passage Point Park,park,47.6521336,-122.322531,en:South Passage Point Park,Q7568189,True
+way_294615046,South Willow Street End,park,47.5406591,-122.2617428,,,False
+way_409292812,Southern Heights Park,park,47.4950413,-122.3160562,,,False
+way_12903132,Space Needle,attraction,47.6205062,-122.3493037,en:Space Needle,Q5317,True
+node_11555403820,Spartan Royal Mansion Gallery,gallery,47.5505444,-122.3189918,,,False
+way_49734706,Spring Street Mini Park,park,47.6117976,-122.3124086,,,False
+way_66649039,Spruce Street Mini Park,park,47.6031134,-122.3046388,,,False
+node_12197541339,Sputnik 1 (engineering model),attraction,47.5182671,-122.2964992,,,False
+relation_1050275,Stan Sayres Memorial Park,park,47.5708465,-122.2775291,,Q49558246,True
+way_173107731,Steve Cox Memorial Park,park,47.511008,-122.3520199,,,False
+way_294906444,Stevens Place,park,47.6194677,-122.2835826,,,False
+node_2373886394,Stevens Place Park,park,47.5771099,-122.310412,,,False
+way_66820434,Stevens Place Park,park,47.5771793,-122.3104738,,,False
+node_2351726154,Stonington Gallery,gallery,47.599075,-122.333106,,,False
+way_66820433,Sturgus Park,park,47.5941552,-122.3149867,,,False
+way_157446923,Summit Slope Park,park,47.6198586,-122.3249549,,Q122760323,True
+way_66984947,Sunset Hill Park,park,47.6840457,-122.4006798,,,False
+way_75971720,Sunset Place,park,47.6666587,-122.3577009,,,False
+way_201065097,Swiftsure (LV-83),attraction,47.6281654,-122.3366777,en:United States lightship Swiftsure (LV-83),Q7656131,True
+way_49734707,T. T. Minor Playground,park,47.6136603,-122.3104443,,,False
+way_66218128,Tashkent Park,park,47.6238017,-122.3235485,,Q122688056,True
+way_937344336,Taylor Creek Headwaters,park,47.502896,-122.2560327,,,False
+way_399771534,Terminal 102 Park,park,47.569957,-122.3486992,,,False
+way_399781440,Terminal 115 Park,park,47.5417282,-122.3352397,,,False
+way_238131125,Terminal 18 Park,park,47.5728986,-122.3542288,,,False
+node_5718338232,Terrace Overlook,viewpoint,47.5122983,-122.2665979,,,False
+way_49734705,Terry Pettus Park,park,47.6367193,-122.3292301,,Q7704910,True
+way_396606870,The Carousel,attraction,47.6061747,-122.341896,,,False
+way_174856218,The Park at Onni South Lake Union,park,47.619451,-122.3348123,,,False
+way_253552729,The Quad,park,47.6572845,-122.3072131,en:University of Washington Quad,Q47090840,True
+node_8403581149,The Ravenna Troll Booth,attraction,47.6705809,-122.3095815,,,False
+node_12942505992,The Seattle Light Room,gallery,47.5559092,-122.2701002,,,False
+way_37056442,The Seattle Public Library - Central Library,attraction,47.6066916,-122.3326524,en:Seattle Central Library,Q2531939,True
+way_14210847,Thomas C. Wales Park,park,47.6403316,-122.3452379,,,False
+way_171725296,Thomas Street Mini Park,park,47.6210331,-122.3262572,,,False
+way_305589496,Thorndyke Park,park,47.6350101,-122.3901739,,,False
+way_1464057384,Thornton Creek Natural Area,park,47.715186,-122.2987099,,,False
+way_37299975,Thornton Creek Water Quality Channel,park,47.7022455,-122.3244854,,,False
+node_4428337793,Three Brick Monoliths,attraction,47.6562224,-122.309832,,,False
+way_37623411,Thyme Patch Park,park,47.6707219,-122.395203,,,False
+way_101677291,Tilikum Place,park,47.6183082,-122.347393,en:Tilikum Place,Q7802152,True
+node_2936142197,Tobya Art Gallery,gallery,47.5769978,-122.297421,,,False
+way_471188213,Triangle Park,park,47.5416363,-122.2933648,,,False
+way_296586215,Triangle Park,park,47.5430178,-122.3699941,,,False
+way_295288784,Troll's Knoll Park,park,47.651496,-122.3472918,,,False
+way_57386820,Trolley Hill Park,park,47.6350874,-122.3470844,,,False
+way_1382283520,Trudy's Triangle,park,47.5766408,-122.2861502,,,False
+node_8156900401,Twilight,attraction,47.6278218,-122.3364,,,False
+way_764113867,Tổ Đình Việt Nam;Vietnamese Cultural Center,park,47.5378815,-122.3626671,,,False
+node_825301150,Underground Tour,attraction,47.6023507,-122.333723,,,False
+way_69153438,Union Station Square,park,47.5994497,-122.3300861,,,False
+node_5908598837,Unity Museum,museum,47.6610046,-122.3133224,,,False
+way_69153441,University Circle,park,47.6718495,-122.2754084,,,False
+way_349614943,University Lake Shore Place,park,47.7189788,-122.2800539,,,False
+way_53615747,University Playground,park,47.664433,-122.3193127,,,False
+way_368569221,University Street Parklet,park,47.6128854,-122.3237008,,,False
+way_338886326,Urban Triangle Park,park,47.6169131,-122.3378125,,,False
+way_69153432,Ursula Judkins Viewpoint,park,47.6320773,-122.390346,,,False
+way_56176618,Van Asselt Park,park,47.5394821,-122.2938851,,,False
+node_2158761201,Vermillion,gallery,47.6144208,-122.3179514,,,False
+way_14026690,Victor Steinbrueck Park,park,47.610169,-122.3438714,,Q7926370,True
+way_69708554,Victory Creek Park,park,47.7092576,-122.3154182,,,False
+way_69708562,Victory Heights Playground,park,47.7057031,-122.3079025,,,False
+way_1099979001,Vietnam Veterans Memorial Park,park,47.5201586,-122.3017867,,,False
+way_69200843,View Park,park,47.6038174,-122.3255288,,,False
+way_498701167,View Point Park,park,47.5640237,-122.2986178,,,False
+way_69708557,View Ridge Park,park,47.6803628,-122.2810818,,Q49575135,True
+way_224310145,View Terrace,viewpoint,47.6611045,-122.3567727,,,False
+way_296586212,Viewpoint Park,park,47.5487236,-122.3714939,,,False
+way_409581625,Vintners Park,park,47.6484167,-122.3528525,,,False
+way_51809160,Viretta Park,park,47.6185069,-122.2820756,,Q7933704,True
+way_29897483,Virgil Flaim Park,park,47.7179605,-122.2994083,,,False
+way_201065242,Virginia V,attraction,47.6281738,-122.3370281,en:Virginia V,Q7934642,True
+way_13800188,Volunteer Park,park,47.6303808,-122.3156097,en:Volunteer Park (Seattle),Q7941040,True
+way_40790430,Volunteer Park Water Tower,viewpoint,47.629022,-122.314573,,,False
+way_51809162,Waldo J. Dahl Park,park,47.685279,-122.2993151,,Q49481656,True
+way_158265918,Wallingford Playfield,park,47.6585824,-122.3374174,,,False
+way_75002679,Wallingford Steps,park,47.6471594,-122.3363733,,,False
+way_49100266,Wallingford Triangle Park,park,47.6528839,-122.3288643,,,False
+way_54144516,War Garden Public Park,park,47.6655318,-122.3527807,,,False
+way_53371551,Ward Springs Park,park,47.6277657,-122.3492366,,,False
+relation_6618625,Warren G. Magnuson Park,park,47.6817869,-122.2564215,,Q10323074,True
+way_797212812,Washington International School Preschool Park,park,47.7339393,-122.3438183,,,False
+relation_241864,Washington Park Arboretum,park,47.6359514,-122.2921914,en:Washington Park Arboretum,Q7972107,True
+way_75010395,Washington Street Boat Landing,park,47.6009102,-122.3362531,,Q116424420,True
+way_57883614,Waterfall Garden,park,47.6002088,-122.3319734,,Q28153990,True
+way_1334956995,Waterfront Park,park,47.6037458,-122.3406283,en:Waterfront Park (Seattle),Q7974088,True
+way_292807103,Waterway 1,park,47.6535282,-122.2807785,,,False
+way_301417613,Waterway 15,park,47.6535982,-122.3245618,,,False
+way_264848182,Waterway 18 Park,park,47.6493376,-122.3315202,,,False
+relation_7174146,Waterway 19,park,47.6470331,-122.3331294,,,False
+way_343523307,Waterway 21,park,47.6473343,-122.3397787,,,False
+node_3503649443,Waterway 21 Viewpoint,viewpoint,47.6473465,-122.3397606,,,False
+way_328488998,Waterway 22,park,47.6480271,-122.3426817,,,False
+way_462865832,Waterway 23,park,47.6486836,-122.3467692,,,False
+way_58740248,Waterway 5 Park,park,47.6269508,-122.3343689,,,False
+relation_960412,Waterway 6 Park,park,47.6277378,-122.3326624,,,False
+relation_960410,Waterway 9,park,47.6337928,-122.327071,,,False
+way_75010388,Weather Watch Park,park,47.567454,-122.4098479,,,False
+way_75010393,Webster Park,park,47.6776561,-122.3975473,,,False
+way_913587104,Wedgwood Pocket Park,park,47.6911071,-122.2909711,,,False
+way_419546359,Wedgwood Square,park,47.6882136,-122.2947582,,,False
+way_1471546850,Wehrell's Lookout,park,47.5690022,-122.2745342,,,False
+way_1049804467,West Bertona Street End,park,47.6505179,-122.4183191,,,False
+relation_2223276,West Duwamish Greenbelt,park,47.5499928,-122.3496183,,,False
+way_52563649,West Ewing Mini Park,park,47.652029,-122.3604347,,,False
+way_306759590,West Gateway Park,park,47.6351545,-122.3018831,,,False
+relation_4777933,West Magnolia Playfield,park,47.6436587,-122.3996485,,,False
+way_546458989,West Mercer Stairs Park,park,47.62462,-122.3642248,,,False
+way_40833028,West Montlake Park,park,47.646026,-122.3104148,,Q7986019,True
+way_49734704,West Queen Anne Playfield,park,47.6353718,-122.359668,,,False
+way_31870890,Westcrest Park,park,47.5227723,-122.3401704,,Q49579222,True
+way_607816885,Westcrest Park Viewpoint,viewpoint,47.523067,-122.3433955,,,False
+way_8097291,Westlake Park,park,47.6109076,-122.3370747,en:Westlake Park (Seattle),Q7988988,True
+way_75978288,Westlake Square,park,47.6136257,-122.3372974,,Q16903149,True
+way_703793733,White Center Heights Park,park,47.5106783,-122.3440121,,,False
+way_60713727,William Grose Park,park,47.618006,-122.2929652,,,False
+way_159118103,Williams Place,park,47.6198143,-122.3131485,,,False
+way_160548892,Windermere Park,park,47.6655319,-122.2674821,,Q49581929,True
+node_2965374552,Wing Luke Museum,museum,47.5982461,-122.3228705,en:Wing Luke Museum,Q8025096,True
+way_490766132,Wingard Court North Street End,park,47.727592,-122.351397,,,False
+node_4622534789,Wings over Washington,attraction,47.6061547,-122.34216,,,False
+way_25807525,Wisteria Park,park,47.6004448,-122.3124087,,Q119459067,True
+way_799503882,Woodbine Park,park,47.7069817,-122.3790665,,,False
+way_8097142,Woodland Park,park,47.6695646,-122.3436519,,Q2388076,True
+way_8097127,Woodland Park Zoo,zoo,47.6684421,-122.3509009,en:Woodland Park Zoo,Q8032871,True
+node_12160621098,Wright Flyer,attraction,47.518137,-122.2965786,,,False
+relation_960414,Yale Avenue North Street End,park,47.6294977,-122.3314272,,,False
+way_521393270,Yesler Terrace Park,park,47.6012425,-122.321185,,,False
+way_521395923,Yesler Terrace Pocket Park,park,47.6025231,-122.3200689,,,False
+node_14353307349,Yick Fung Co.,museum,47.5982205,-122.3227402,,,False
+way_56395160,York Park,park,47.5704733,-122.2955731,,,False
+way_336930534,York Playground,park,47.5728725,-122.2907653,,,False
+way_53333108,həʔapus Village Park and Shoreline Habitat,park,47.5582137,-122.3496703,,,False
+way_400331208,sbəq̓ʷaʔ Park and Shoreline Habitat,park,47.5605652,-122.3438125,,,False
+way_363207055,t̓ałt̓ałucid Park and Shoreline Habitat,park,47.5336793,-122.3231236,,,False
+way_395691258,t̓uʔəlaltxʷ Village Park and Shoreline Habitat,park,47.5671375,-122.3521356,,,False

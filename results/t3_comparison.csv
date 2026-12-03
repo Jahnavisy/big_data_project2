@@ -1,0 +1,5 @@
+experiment,model,condition,spearman_correlation,top5_overlap_count,median_percentage_error,percentage_error_count,matched_neighborhood_count,skipped_neighborhoods,invented_neighborhoods
+Groq_without_data,Groq,without_data,0.2945003710363823,2,72.00622083981337,59,59,,
+Ollama_without_data,Ollama,without_data,0.46194434011193136,1,133.2814930015552,59,59,,
+Ollama_with_data,Ollama,with_data,0.8807855132865517,4,195.56650246305415,59,59,,
+Groq_with_data,Groq,with_data,0.9167618147669293,5,5.3191489357798674e-05,59,59,,

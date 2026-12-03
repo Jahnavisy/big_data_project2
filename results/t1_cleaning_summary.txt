@@ -1,0 +1,45 @@
+
+SAFEStay - TASK 1 CLEANING SUMMARY
+==================================
+
+Dataset: Seattle incident reports
+Date range: January 1, 2022 - December 31, 2024
+
+CLEANING PROCESS
+
+Starting raw records: 253,651
+
+Step 1 - Duplicate removal:
+Records remaining: 253,651
+Records removed: 0
+
+Step 2 - Date validation:
+Records remaining: 253,651
+Records removed: 0
+
+Step 3 - Date range restriction:
+Records remaining: 253,651
+Records removed: 0
+
+Step 4 - Neighbourhood validation:
+Records remaining: 253,306
+Records removed: 345
+
+Step 5 - Coordinate validation:
+Records remaining: 218,603
+Records removed: 34,703
+
+Step 6 - Seattle boundary validation:
+Records remaining: 216,755
+Records removed: 1,848
+
+FINAL RESULTS
+
+Total records removed: 36,896
+Total cleaned records: 216,755
+Distinct neighbourhoods: 59
+Minimum incident date: 2022-01-01 00:00:00
+Maximum incident date: 2024-12-31 23:55:00
+
+Cleaned dataset:
+/Users/saihiranyaakarapu/Desktop/28-Seattle-GP2/processed/clean_incidents.parquet

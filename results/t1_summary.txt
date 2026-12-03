@@ -1,0 +1,40 @@
+TASK 1: SEATTLE INCIDENT DATA PIPELINE SUMMARY
+
+DATA SOURCE
+Seattle Police Department incident reports
+Source API: https://data.seattle.gov/resource/tazs-3rd5.json
+Date range requested: January 1, 2022 - December 31, 2024
+
+CLEANING RESULTS
+Raw records downloaded: 253651
+Cleaned records retained: 216755
+Total records removed during cleaning: 36896
+Distinct neighbourhoods: 59
+Cleaned date range: 2022-01-01 00:00:00 to 2024-12-31 23:55:00
+
+CLASSIFICATION MAPPING
+PERSON   -> Crimes Against Persons
+PROPERTY -> Crimes Against Property
+Other source categories -> Other
+
+CLASSIFICATION TOTALS
+Crimes Against Persons: 22287
+Crimes Against Property: 162751
+Other: 31717
+Total classified incidents: 216755
+
+MONTHLY SUMMARY
+Number of neighbourhood/year/month rows: 2110
+
+Each summary row includes:
+- Neighbourhood
+- Year
+- Month
+- Total incidents
+- Crimes against persons
+- Crimes against property
+- Other incidents
+- Top three offence subcategories and counts
+
+OUTPUT
+processed/neighbourhood_month.parquet

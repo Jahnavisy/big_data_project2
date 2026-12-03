@@ -1,0 +1,23 @@
+Prepare a traveler-friendly Seattle summary for December. Use the supplied Top 10 attractions and Top 5 neighborhoods. Explain the attraction choices and hotel context, and compare neighborhoods using the provided information. Incident averages should be described responsibly without safety conclusions. Do not introduce unsupported numerical claims.
+
+TOP 10 ATTRACTIONS CSV:
+rank,name,category,neighborhood,avg_monthly_incidents,nearby_hotel_count,cheapest_nearby_hotel,cheapest_nearby_price
+1,Denny Park,park,Cascade,315.0,38,Travelodge by Wyndham Seattle by the Space Needle,71.0
+2,Lake Union Park,park,Cascade,315.0,20,Travelodge by Wyndham Seattle by the Space Needle,71.0
+3,Museum of History and Industry,museum,Cascade,315.0,20,Travelodge by Wyndham Seattle by the Space Needle,71.0
+4,Burke Museum of Natural History and Culture,museum,University District,240.33333333333337,4,"Staypineapple, University Inn, University District",117.0
+5,Denny Yard,park,University District,240.33333333333337,4,"Staypineapple, University Inn, University District",117.0
+6,Henry Art Gallery,museum,University District,240.33333333333337,4,"Staypineapple, University Inn, University District",117.0
+7,North Passage Point Park,park,University District,240.33333333333337,4,"Staypineapple, University Inn, University District",117.0
+8,Peace Park,park,University District,240.33333333333337,4,"Staypineapple, University Inn, University District",117.0
+9,The Quad,park,University District,240.33333333333337,4,"Staypineapple, University Inn, University District",117.0
+10,Fritz Hedges Waterway Park,park,University District,240.33333333333337,2,"Staypineapple, University Inn, University District",117.0
+
+
+TOP 5 NEIGHBORHOODS CSV:
+rank,normalized_neighborhood,attraction_count,avg_monthly_incidents,hotels_within_budget,median_nightly_price
+1,NORTH CENTRAL,38,254.66666666666663,2,113.5
+2,CENTRAL AREA,56,255.33333333333337,0,
+3,SLU/CASCADE,33,315.0,19,123.0
+4,DOWNTOWN COMMERCIAL,78,871.6666666666666,29,164.0
+5,GREATER DUWAMISH,36,237.0,0,
